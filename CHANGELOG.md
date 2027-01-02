@@ -1,3 +1,5 @@
+## [0.11.105](https://github.com/act-security-labs/iam-expand/compare/v0.11.104...v0.11.105) (2027-01-02)
+
 ## [0.11.104](https://github.com/act-security-labs/iam-expand/compare/v0.11.103...v0.11.104) (2026-12-26)
 
 ## [0.11.103](https://github.com/act-security-labs/iam-expand/compare/v0.11.102...v0.11.103) (2026-12-19)
